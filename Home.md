@@ -7,10 +7,11 @@ Edit views of these entities read common fields from BaseEntity class and puts i
 JQuery-UI is used to produce user-friendly date-time fields.
 
 In the real world, parameters should be read from a database of course. GetParameters method of BaseEntity class should be used for this purpose.
-The project is developed in ASP NET Core MVC and covers the following topics:
 
-Using Partial Views
-Inheritance
-Abstract classes
-Virtual methods
-JQuery-UI
+**The project was developed in ASP NET Core MVC and covers the following topics:**
+
+* **Using Partial Views**
+* **Inheritance**
+* **Abstract classes**
+* **Virtual methods**
+* **JQuery-UI**
