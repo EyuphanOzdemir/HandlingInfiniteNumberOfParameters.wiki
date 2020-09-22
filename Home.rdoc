@@ -9,8 +9,8 @@ JQuery-UI is used to produce user-friendly date-time fields.
 In the real world, parameters should be read from a database of course. GetParameters method of BaseEntity class should be used for this purpose.
 The project is developed in ASP NET Core MVC and covers the following topics:
 
-1-Using Partial Views
-2-Inheritance
-3-Abstract classes
-4-Virtual methods
-5-JQuery-UI
+((*Using Partial Views*))
+((*Inheritance*))
+((*Abstract classes*))
+((*Virtual methods*))
+((*JQuery-UI*))
